@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Havo ifloslanishi grafigi</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 50px;
+            background-color: #f4f7f6;
+        }
+        .chart-container {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .title {
+            margin-bottom: 20px;
+            color: #333;
+        }
+        svg {
+            display: block;
+        }
+        .label-text {
+            font-size: 12px;
+            fill: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <h2 class="title">Havoning ifloslanishi (15-aprel - 15-may)</h2>
+
+    <div class="chart-container">
+        <!-- SVG Grafik -->
+        <svg width="600" height="300" viewBox="0 0 600 300">
+            <!-- Orqa fon chiziqlari -->
+            <line x1="50" y1="250" x2="550" y2="250" stroke="#eee" stroke-width="1" />
+            <line x1="50" y1="150" x2="550" y2="150" stroke="#eee" stroke-width="1" />
+            <line x1="50" y1="50" x2="550" y2="50" stroke="#eee" stroke-width="1" />
+
+            <!-- Grafik ostini bo'yash (Gradient effekti) -->
+            <path d="M 50 250 L 50 210 L 150 140 L 250 190 L 350 80 L 450 160 L 550 200 L 550 250 Z" 
+                  fill="#1abc9c" fill-opacity="0.2" />
+
+            <!-- Asosiy grafik chizig'i -->
+            <polyline points="50,210 150,140 250,190 350,80 450,160 550,200" 
+                      fill="none" stroke="#1abc9c" stroke-width="3" stroke-linejoin="round" />
+
+            <!-- Nuqtalar -->
+            <circle cx="50" cy="210" r="5" fill="#1abc9c" />
+            <circle cx="150" cy="140" r="5" fill="#1abc9c" />
+            <circle cx="250" cy="190" r="5" fill="#1abc9c" />
+            <circle cx="350" cy="80" r="5" fill="#1abc9c" />
+            <circle cx="450" cy="160" r="5" fill="#1abc9c" />
+            <circle cx="550" cy="200" r="5" fill="#1abc9c" />
+
+            <!-- Sanalar (X o'qi) -->
+            <text x="50" y="275" class="label-text" text-anchor="middle">15-Apr</text>
+            <text x="150" y="275" class="label-text" text-anchor="middle">22-Apr</text>
+            <text x="250" y="275" class="label-text" text-anchor="middle">30-Apr</text>
+            <text x="350" y="275" class="label-text" text-anchor="middle">05-May</text>
+            <text x="450" y="275" class="label-text" text-anchor="middle">10-May</text>
+            <text x="550" y="275" class="label-text" text-anchor="middle">15-May</text>
+
+            <!-- Darajalar (Y o'qi) -->
+            <text x="40" y="210" class="label-text" text-anchor="end">AQI 50</text>
+            <text x="40" y="140" class="label-text" text-anchor="end">100</text>
+            <text x="40" y="80" class="label-text" text-anchor="end">150</text>
+        </svg>
+    </div>
+
+</body>
+</html>
